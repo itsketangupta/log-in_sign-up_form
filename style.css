@@ -7,6 +7,7 @@
 .left svg {
     height: 100%;
     position: absolute;
+    transition: all 5s ease-in-out;
     right: 0;
 }
 
@@ -29,7 +30,49 @@
     align-items: center;
     height: 100vh;
 }
-.sign_up {
+
+.log_in {
     position: absolute;
     right: 0;
+}
+
+
+.shake {
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    50% {
+        transform: translateX(5px);
+    }
+
+    75% {
+        transform: translateX(-5px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+.cartoon1{
+    animation-delay: 0s;
+}
+.cartoon2{
+    animation-delay: 0.1s;
+}
+.cartoon3{
+    animation-delay: 0.2s;
+}
+.cartoon4{
+    animation-delay: 0.3s;
 }

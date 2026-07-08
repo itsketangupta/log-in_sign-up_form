@@ -20,8 +20,6 @@ function move(mx, my) {
 document.addEventListener('mousemove', e => move(e.clientX, e.clientY));
 document.addEventListener('touchmove', e => move(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
 
-
-
 const button = document.getElementById('sign_up');
 const box = document.getElementById('s');
 
@@ -36,16 +34,28 @@ button.addEventListener('click', function () {
     }
 });
 
-// const button = document.getElementById('sign_up');
-// const box = document.getElementById('right');
+const loginBtn = document.getElementById('log_in');
 
-// button.addEventListener('click', function () {
+loginBtn.addEventListener('click', function () {
 
-//     if (box.style.left === '0px') {
-//         box.style.left = 'auto';
-//         box.style.right = '0';
-//     } else {
-//         box.style.right = 'auto';
-//         box.style.left = '0';
-//     }
-// });
+    if (box.style.left === '0px') {
+        box.style.left = 'auto';
+        box.style.right = '0';
+    } else {
+        box.style.right = 'auto';
+        box.style.left = '0';
+    }
+
+});
+
+function flashClass(shake, cartoon) {
+    const element = document.querySelector(cartoon); 
+    
+    if (element) {
+        element.classList.add(shake); 
+
+        setTimeout(() => {
+            element.classList.remove(shake); 
+        }, 400);
+    }
+}

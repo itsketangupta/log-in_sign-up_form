@@ -13,67 +13,71 @@
     <div class="container">
       <div class="right">
         <div class="sign_up"><button id="sign_up" onclick="op()">op</button></div>
+        <button onclick="flashClass('shake', 'cartoon1')" id="shake">shake</button>
       </div>
       <div class="left">
-        <svg id="s" viewBox="0 0 610 800" xmlns="http://www.w3.org/2000/svg">
-          <rect width="610" height="800" fill="#d0d0d0" />
-          <path d="M155 800 L155 180 Q155 140 195 140 L315 140 Q355 140 355 180 L355 800 Z" fill="#00ee00" />
-          <path d="M30 800 L30 400 Q30 360 70 360 L190 360 Q230 360 230 400 L230 800 Z" fill="#FFA500" />
-          <path d="M330 800 L330 390 Q330 350 370 350 L490 350 Q530 350 530 390 L530 800 Z" fill="#FF2D55" />
-          <path d="M355 800 L355 650 Q355 610 395 610 L515 610 Q555 610 555 650 L555 800 Z" fill="#00FFFF" />
+        <div class="log_in"><button id="log_in">op</button></div>
+        <div class="img">
+          <svg id="s" viewBox="0 0 610 800" xmlns="http://www.w3.org/2000/svg">
+            <rect width="610" height="800" fill="#d0d0d0" />
+            <path id="cartoon1" class="cartoon cartoon1" d="M155 800 L155 180 Q155 140 195 140 L315 140 Q355 140 355 180 L355 800 Z" fill="#00ee00" />
+            <path id="cartoon2" class="cartoon cartoon2" d="M30 800 L30 400 Q30 360 70 360 L190 360 Q230 360 230 400 L230 800 Z" fill="#FFA500" />
+            <path id="cartoon3" class="cartoon cartoon3" d="M330 800 L330 390 Q330 350 370 350 L490 350 Q530 350 530 390 L530 800 Z" fill="#FF2D55" />
+            <path id="cartoon4" class="cartoon cartoon4" d="M355 800 L355 650 Q355 610 395 610 L515 610 Q555 610 555 650 L555 800 Z" fill="#00FFFF" />
 
-          <g class="e" data-x="218" data-y="230">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
-          <g class="e" data-x="292" data-y="230">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
+            <g class="e" data-x="218" data-y="230">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
+            <g class="e" data-x="292" data-y="230">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
 
-          <g class="e" data-x="105" data-y="455">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
-          <g class="e" data-x="182" data-y="455">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
+            <g class="e" data-x="105" data-y="455">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
+            <g class="e" data-x="182" data-y="455">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
 
-          <g class="e" data-x="393" data-y="435">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
-          <g class="e" data-x="467" data-y="435">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
+            <g class="e" data-x="393" data-y="435">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
+            <g class="e" data-x="467" data-y="435">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
 
-          <g class="e" data-x="430" data-y="690">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
-          <g class="e" data-x="504" data-y="690">
-            <circle r="22" fill="#111" />
-            <circle r="17" fill="white" />
-            <circle class="p" r="10" fill="#111" />
-            <circle class="g" r="4" fill="white" />
-          </g>
-        </svg>
+            <g class="e" data-x="430" data-y="690">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
+            <g class="e" data-x="504" data-y="690">
+              <circle r="22" fill="#111" />
+              <circle r="17" fill="white" />
+              <circle class="p" r="10" fill="#111" />
+              <circle class="g" r="4" fill="white" />
+            </g>
+          </svg>
+        </div>
       </div>
     </div>
   </div>
